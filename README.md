@@ -14,9 +14,6 @@
 ---
 
 ## Preview Final Project
-
-- Home Screen
-- Product Screen
   
 <img src="./preview/Shellify—ThePremiumMockupEngine.png" alt=" Design" />
 <img src="./preview/Shellify—ThePremiumMockupEngine-2.png" alt="Devices" />
